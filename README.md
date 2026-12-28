@@ -64,7 +64,7 @@ I'm a **BS Software Engineering student** based in **Pakistan** focused on **AI-
   <tr>
     <td width="50%" valign="top">
       <h3 align="left">
-        <a href="https://github.com/Sheeskhan123/peshawar-ai-planner">Peshawar AI Planner</a>
+        <a href="[https://github.com/Sheeskhan123/peshawar-ai-planner](https://github.com/Sheeskhan123/peshawar---ai---planner-)">Peshawar AI Planner</a>
       </h3>
       <p>
         Multi-step AI travel planner with callable tool execution, PKR budget verification, accessibility checks, and live disruption replanning (rain/venue closure).
