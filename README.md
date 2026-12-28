@@ -86,7 +86,7 @@ I'm a **BS Software Engineering student** based in **Pakistan** focused on **AI-
       <p>
         <img src="https://img.shields.io/badge/AI-0d1117?style=flat-square&logo=openai&logoColor=10b981" />
         <img src="https://img.shields.io/badge/Full--Stack-0d1117?style=flat-square&logo=nodedotjs&logoColor=339933" />
-        <img src="https://img.shields.io/badge/Status-In_Development-f59e0b?style=flat-square" />
+      <img src="https://img.shields.io/badge/Status-Completed-10b981?style=flat-square" />
       </p>
     </td>
   </tr>| **TechLounge Winter Hack Challenge** | Project completed |
