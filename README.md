@@ -89,7 +89,7 @@ I'm a **BS Software Engineering student** based in **Pakistan** focused on **AI-
         <img src="https://img.shields.io/badge/Status-In_Development-f59e0b?style=flat-square" />
       </p>
     </td>
-  </tr>
+  </tr>| **TechLounge Winter Hack Challenge** | Project completed |
 </table>| **VentureForge 2027** | Built [StudyMate AI](https://github.com/Sheeskhan123/studymate-ai) (Everyday Life & Learning) |
 
 ---
