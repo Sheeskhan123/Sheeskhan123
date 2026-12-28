@@ -78,7 +78,7 @@ I'm a **BS Software Engineering student** based in **Pakistan** focused on **AI-
     </td>
     <td width="50%" valign="top">
       <h3 align="left">
-     
+     <img src="https://img.shields.io/badge/Status-Completed-10b981?style=flat-square" />
       </h3>
       <p>
         Personalized AI study companion helping students organize topics, practice concepts, and learn more effectively with adaptive guidance.
