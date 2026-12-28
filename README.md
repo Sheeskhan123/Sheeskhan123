@@ -8,7 +8,11 @@
   <a href="https://github.com/Sheeskhan123?tab=followers">
     <img src="https://img.shields.io/github/followers/Sheeskhan123?label=Followers&style=for-the-badge&color=10b981&labelColor=0d1117&logo=github" alt="GitHub Followers" />
   </a>
- [ <a href="https://linkedin.com/in/YOUR-LINKEDIN">](https://www.linkedin.com/in/shees-ahmad-32983b379.)
+ <p align="center">
+  <a href="https://github.com/Sheeskhan123?tab=followers"><img src="https://img.shields.io/github/followers/Sheeskhan123?style=for-the-badge&logo=github&color=10b981" alt="Followers" /></a>
+  <a href="https://www.linkedin.com/in/shees-ahmad-32983b379"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Location-Pakistan-1f2937?style=for-the-badge" alt="Pakistan" />
+</p>
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" />
   </a>
   <a href="mailto:YOUR-EMAIL@example.com">
