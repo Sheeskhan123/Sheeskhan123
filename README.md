@@ -1,4 +1,6 @@
-<div align="center">
+ <p align="center">
+  <img src="animated-footer.gif" width="100%" alt="Animated developer terminal" />
+</p>                                                                                                                <div align="center">
 
 <!-- Minimal Hero Banner -->
 <img src="animated-banner.gif" width="100%" alt="Shees Ahmad Banner" />
