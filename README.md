@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Minimal Hero Banner -->
-<img src="banner.png" width="100%" alt="Shees Ahmad Banner" />
+<img src="animated-banner.gif" width="100%" alt="Shees Ahmad Banner" />
 
 <!-- Crisp Social & Status Badges -->
 <p>
