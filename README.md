@@ -1,23 +1,74 @@
-<h1 align="center">Hi, I'm Shees Ahmad 👋</h1>
-<p align="center">Software Engineering Student | AI & Web Developer | Hackathon Builder</p>
+<div align="center">
 
-## About Me
-I'm a software engineering student from Pakistan, passionate about building AI-powered applications that solve real-world problems.
+# `$ whoami`
 
-## Featured Project
-### Peshawar AI Planner
-A smart travel planning agent with personalized itineraries, budget validation and adaptive replanning.
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1200&color=00FF66&center=true&vCenter=true&width=650&lines=Shees+Ahmad;Software+Engineering+Student;AI+%26+Web+Development;Building+Real-World+Solutions)
 
-[View source code](https://github.com/Sheeskhan123/peshawar---ai---planner-)
+![Focus](https://img.shields.io/badge/FOCUS-AI%20%26%20WEB-00FF66?style=for-the-badge&labelColor=161B22)
+![Location](https://img.shields.io/badge/LOCATION-PAKISTAN-00FF66?style=for-the-badge&labelColor=161B22)
+![Followers](https://img.shields.io/github/followers/Sheeskhan123?style=for-the-badge&color=00FF66&labelColor=161B22&logo=github)
 
-## Technologies I'm Learning
-- C++ and TypeScript
-- React and Node.js
-- Google Cloud and Gemini AI
-- Git and GitHub
+</div>
 
-## Currently Building
-**StudyMate AI** — an AI-powered learning companion for university students.
+```bash
+┌──(shees@developer)-[~]
+└─$ cat about_me.txt
+
+╔══════════════════════════════════════════════╗
+  Software Engineering Student
+  AI & Web Development Enthusiast
+  Hackathon Participant | Problem Solver
+  Building smarter solutions with technology
+╚══════════════════════════════════════════════╝
+```
 
 ---
-*Learning, building, and improving with every project.*
+
+## 🧑‍💻 About Me
+
+```typescript
+const shees = {
+  name: "Shees Ahmad",
+  location: "Pakistan",
+  education: "BS Software Engineering",
+  interests: ["Artificial Intelligence", "Web Development"],
+  learning: ["C++", "TypeScript", "React", "Node.js"],
+  currentProject: "StudyMate AI",
+  goal: "Build technology that solves real problems"
+};
+```
+
+## ⚡ Tech Stack
+
+<div align="center">
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+## 🚀 Featured Projects
+
+| Project | Description | Status |
+| :--- | :--- | :--- |
+| [Peshawar AI Planner](https://github.com/Sheeskhan123/peshawar---ai---planner-) | AI-powered travel planning and adaptive replanning | Deployed |
+| StudyMate AI | Personalized AI study companion for students | In development |
+
+## 🏆 Hackathons
+
+- GDG Peshawar BuildSprint 2026 — Project submitted
+- VentureForge Winter Break Challenge — Project in development
+
+---
+
+<div align="center">
+
+### `> Always learning. Always building.`
+
+[![GitHub](https://img.shields.io/badge/Follow_Me-GitHub-00FF66?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sheeskhan123)
+
+</div>
