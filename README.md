@@ -57,6 +57,19 @@ const shees = {
 | :--- | :--- | :--- |
 | [Peshawar AI Planner](https://github.com/Sheeskhan123/peshawar---ai---planner-) | AI-powered travel planning and adaptive replanning | Deployed |
 | StudyMate AI | Personalized AI study companion for students | In development |
+## 📊 GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sheeskhan123&show_icons=true&theme=merko&hide_rank=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sheeskhan123&layout=compact&theme=merko)
+
+</div>
+
+## 📈 Contribution Activity
+
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sheeskhan123&theme=merko&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ## 🏆 Hackathons
 
