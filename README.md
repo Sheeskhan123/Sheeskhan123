@@ -90,7 +90,7 @@ I'm a **BS Software Engineering student** based in **Pakistan** focused on **AI-
       </p>
     </td>
   </tr>
-</table>
+</table>| **VentureForge 2027** | Built [StudyMate AI](https://github.com/Sheeskhan123/studymate-ai) (Everyday Life & Learning) |
 
 ---
 
